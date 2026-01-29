@@ -1,9 +1,10 @@
+Project URL: https://trunghuy17.github.io/Single-Page-CV/
+
+
 # Single page CV (HTML only)
 This is a simple **single-page CV project** built using **pure HTML and basic CSS**.  
 The purpose of this project is to practice **semantic HTML structure**, proper **heading hierarchy**, and basic **document layout**, following a frontend learning roadmap.
 
-## Project URL
-https://trunghuy17.github.io/Single-Page-CV/
 
 ## 🎯 Project Goals
 
